@@ -14,7 +14,7 @@ Android developer. occasionally found in a disassembler.
 
 <div align="center">
 
-![stats](https://github-readme-stats.vercel.app/api?username=HarukaYamamoto0&show_icons=true&theme=dark&hide_border=true&count_private=true&hide=stars,issues)
+![stats](https://github-stats-extended.vercel.app/api?username=HarukaYamamoto0&show_icons=true&theme=dark&hide_border=true&count_private=true&hide=stars,issues)
 <img src="https://count.getloli.com/@harukadev?theme=booru-lewd&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=0" alt="view counter">
 
 </div>
