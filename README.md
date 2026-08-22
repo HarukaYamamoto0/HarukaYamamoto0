@@ -1,7 +1,7 @@
 <div align="center">
 Android developer. occasionally found in a disassembler.
 
-`Kotlin` · `Jetpack Compose` · `TypeScript` · `Rust` · `C`
+`Rust` · `Jetpack Compose for desktop` · `TypeScript` · `C#`
 
 [![blog](https://img.shields.io/badge/blog-harukadev.com-black?style=flat-square)](https://harukadev.com)
 [![linkedin](https://img.shields.io/badge/-harukadev-0a66c2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/harukadev)
