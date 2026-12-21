@@ -1,5 +1,5 @@
 <div align="center">
-Android developer. occasionally found in a disassembler.
+Backend developer. occasionally found in a disassembler.
 
 `Rust` · `Jetpack Compose for desktop` · `TypeScript` · `C#`
 
